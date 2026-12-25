@@ -29,6 +29,11 @@ AGID (Automatically Generated Inflection Database), version 2016.01.19
 Copyright 2000–2016 Kevin Atkinson
 Original notices and upstream conditions: https://wordlist.aspell.net/agid-readme/
 Includes attributed UK Advanced Cryptics Dictionary and Princeton WordNet sources, among others.
+UK Advanced Cryptics Dictionary, version 1.6 (31 July 1999).
+Copyright (c) J Ross Beresford 1993-1999. All Rights Reserved.
+Original verbatim notice alongside this file: UKACD-1.6-NOTICE.txt
+Author’s archived original project site: https://web.archive.org/web/19991103002926id_/http://www.bryson.demon.co.uk/wordlist.html
+Notice SHA-256: 72a0d26edd497b3232eb71610ddd109fae54f60069378f8adee3b5bff493de73
 Changes: filter and index mappings for supported dictionary forms.
 
 CMU Pronouncing Dictionary (CMUdict)
