@@ -1,0 +1,42 @@
+CinEspañol / Source acknowledgments / December 25, 2026
+====================================================
+This is an attribution reference, not a release clearance or a grant of additional rights.
+The adapted dictionary database is not publicly downloadable pending redistribution review.
+
+English Wiktionary contributors — https://en.wiktionary.org/
+Wikimedia Terms of Use: https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use
+Wiktionary text generally CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+Spanish Data by Doozan — https://github.com/doozan/spanish_data/tree/d23e4048b98f58fa75da92aa44295af418c31cd6
+Revision d23e4048b98f58fa75da92aa44295af418c31cd6
+Files: es-en.data, es_allforms.csv, frequency.csv
+README/source credits: https://github.com/doozan/spanish_data/blob/d23e4048b98f58fa75da92aa44295af418c31cd6/README.md
+Generation recipe: https://github.com/doozan/spanish_data/blob/d23e4048b98f58fa75da92aa44295af418c31cd6/Makefile
+FrequencyWords (Hermit Dave), from OpenSubtitles: https://github.com/hermitdave/FrequencyWords
+Spanish Data README credits the frequency file under CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/
+FrequencyWords presently labels data CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Upstream generation recipe includes CREA and historical n-grams; redistribution permissions require further verification.
+Changes: select, normalize and filter dictionary entries and inflected forms; simplify learner-facing translations; retain alternate searchable forms; add categories, rankings and indexes.
+
+wordfreq 3.1.1 — copyright 2022 Robyn Speer
+Release and its source documentation: https://pypi.org/project/wordfreq/3.1.1/
+Upstream attribution notice: https://github.com/rspeer/wordfreq/blob/master/NOTICE.md
+Python program Apache-2.0; data CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Credit the freely available SUBTLEX wordlists by Marc Brysbaert and colleagues; Google Books Ngrams, Wikipedia, OpenSubtitles, ParaCrawl and other sources identified in wordfreq documentation.
+Changes: selected vocabulary frequency estimates and ranks, stored in an indexed database.
+
+AGID (Automatically Generated Inflection Database), version 2016.01.19
+Copyright 2000–2016 Kevin Atkinson
+Original notices and upstream conditions: https://wordlist.aspell.net/agid-readme/
+Includes attributed UK Advanced Cryptics Dictionary and Princeton WordNet sources, among others.
+Changes: filter and index mappings for supported dictionary forms.
+
+CMU Pronouncing Dictionary (CMUdict)
+Copyright © 1993–2015 Carnegie Mellon University
+Revision 74790861f652b15e4ac49015a90074ad62a27690
+Original license: https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/LICENSE
+Full text alongside this notice: CMUDICT-LICENSE.txt
+Changes: transform source phonemes and stress information into simplified pronunciation guides.
+
+Third-party license terms govern the respective data and differ from the application’s own code and branding. App Store distribution and certain upstream rights remain under review.
+Contact: michaelangeloCinelli@gmail.com
